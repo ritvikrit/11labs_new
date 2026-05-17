@@ -1,0 +1,4 @@
+openai==1.14.0
+elevenlabs==0.3.0
+numpy==1.26.4
+sounddevice==0.4.6
